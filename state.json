@@ -1,7 +1,5 @@
 {
   "seen_ids": [
-    "2ea71d00-98f8-408b-94cf-8e32599dfa18",
-    "f227a101-2e60-4bb6-a00f-4c5a2e76dde7",
     "1e5877d6-9b03-523f-9717-fbc22cb2c2e2",
     "06724e10-e84b-4dc8-8b2d-2e8c31cfdb1c",
     "77bfebf5-f3a5-587d-bc77-04bf7cd477a3",
@@ -1999,7 +1997,9 @@
     "58257559-f1e4-5111-b0fd-b63eda555b0f",
     "a58a0fa3-ed35-542d-953e-585b9955a32e",
     "a8617188-596a-52b5-a60f-175ec29c29a6",
-    "89781a3c-abf3-4470-96ca-9bdfe51ac737"
+    "89781a3c-abf3-4470-96ca-9bdfe51ac737",
+    "877fb7b7-cf54-4287-981b-605254f8550a",
+    "efc2d282-2227-4d00-b74d-d08bbf57ce96"
   ],
   "bootstrapped": true
 }
